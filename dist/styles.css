@@ -48,3 +48,13 @@ footer{background:var(--cafe);color:var(--marfim);box-shadow:0 0 0 100vmax var(-
   .portrait { max-width: 448px; margin-inline: auto; }
   .photo-frame-small { border-radius: 40px 11.2px; }
 }
+
+.hero-location {
+  text-align: center;
+  text-wrap: balance;
+}
+.service-area { display: inline-block; }
+@media (max-width: 700px) {
+  .hero-location .location-divider { display: none; }
+  .hero-location .service-area { display: block; }
+}
