@@ -105,3 +105,33 @@ footer{flex-wrap:wrap}
 @media (max-width: 420px) {
   .assessment-steps { grid-template-columns: minmax(0, 1fr); }
 }
+
+.treatment-link { color: var(--texto-dourado); text-underline-offset: .18em; }
+.hero-location { text-wrap: balance; }
+.hero-location span { display: inline-block; }
+.reason-card { padding: .85rem 1rem; }
+.reason-card p { margin: .3rem 0 0; }
+@media (max-width: 700px) {
+  .hero { padding-block: 1.4rem 1.8rem; gap: 1.25rem; }
+  .hero .kicker { margin-bottom: .65rem; }
+  .hero h1 { font-size: clamp(3.5rem, 15vw, 5.8rem); }
+  .hero .lead { margin-block: .85rem; font-size: 1rem; }
+  .hero .proof { margin-top: .65rem; }
+  .hero .portrait { width: min(100%, 310px); }
+  .hero .portrait img { aspect-ratio: 5 / 4; object-position: center 25%; }
+  .section { padding-block: 1.85rem; }
+  .section h2 { font-size: clamp(2.45rem, 9vw, 3.2rem); }
+  .split, .bio { gap: .95rem; }
+  .reasons-grid { gap: .4rem; margin-top: .75rem; }
+  .reason-card { padding: .5rem .8rem; }
+  .reason-card h3, .steps h3 { font-size: 1.4rem; }
+  .reason-card p, .steps p, details p { font-size: .92rem; }
+  summary { font-size: 1.32rem; padding-block: .62rem; }
+  .steps { gap: .65rem; margin-top: .85rem; }
+  .steps li { position: relative; padding: .55rem 0 0 2rem; }
+  .steps li::before { position: absolute; left: 0; font-size: 1.3rem; }
+  .steps h3 { margin: 0 0 .25rem; }
+  .bio .photo-frame { max-width: 145px; }
+  .bio p + p { margin-top: .55rem; }
+  footer { gap: .7rem; padding-block: 1.25rem; }
+}
