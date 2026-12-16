@@ -59,3 +59,33 @@ footer{flex-wrap:wrap}
 @media (max-width:700px){#tratamentos .section{padding-block:2.8rem}}
 #sobre{background:oklch(33% .018 55)}
 #sobre .kicker{color:var(--champanhe)}
+
+.hero .lead { margin-bottom: .6rem; }
+.hero-practice {
+  margin-bottom: 1rem;
+  color: var(--texto-suave);
+  font-size: .92rem;
+}
+.about-registration { color: var(--champanhe); }
+.footer-contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .4rem 1rem;
+}
+.floating[hidden] { display: none; }
+@media (max-width: 700px) {
+  .floating {
+    font-size: .83rem;
+    padding: .45rem .8rem;
+    bottom: calc(.55rem + env(safe-area-inset-bottom));
+  }
+  main > section:not(.hero):not(.contact) {
+    scroll-margin-bottom: calc(3rem + env(safe-area-inset-bottom));
+  }
+  main > section:not(.hero):not(.contact) .section,
+  main > section.section:not(.contact) {
+    padding-bottom: calc(3.6rem + 1.25rem + env(safe-area-inset-bottom));
+  }
+}
